@@ -5,8 +5,8 @@
 
 pkgname=no-risk-launcher
 # Upstream-Tag mit Bindestrich (für URL), Arch-pkgver mit Unterstrich.
-_upstreamver=0.6.33-beta.8
-pkgver=0.6.33_beta.8
+_upstreamver=0.6.33-beta.9
+pkgver=0.6.33_beta.9
 pkgrel=1
 pkgdesc="NoRisk Client Launcher (binary repack)"
 arch=('x86_64')
@@ -17,7 +17,7 @@ optdepends=('libayatana-appindicator: Tray-Icon-Unterstützung')
 options=('!strip')
 source=("NoRiskClient-Linux-${_upstreamver}.deb::https://github.com/NoRiskClient/noriskclient-launcher/releases/download/v${_upstreamver}/NoRiskClient-Linux.deb")
 # SHA256 aus GitHub-API digest verifiziert (v0.6.29-beta.6):
-sha256sums=('6d9cdfa4f18d19deb4d33c0c81c764dc4cd1d1b70ad84e7dfbfecf434dbc6a9d')
+sha256sums=('b9cccaafb274476c9e34e37a4713c7eab7f4b2fec07e5d2aa36e762ab01048c5')
 
 package() {
     bsdtar -xf "$srcdir/NoRiskClient-Linux-${_upstreamver}.deb" -C "$srcdir"
