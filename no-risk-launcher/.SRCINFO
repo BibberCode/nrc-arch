@@ -1,6 +1,6 @@
 pkgbase = no-risk-launcher
 	pkgdesc = NoRisk Client Launcher (binary repack)
-	pkgver = 0.6.33_beta.10
+	pkgver = 0.6.33
 	pkgrel = 1
 	url = https://github.com/NoRiskClient/noriskclient-launcher
 	arch = x86_64
@@ -9,7 +9,7 @@ pkgbase = no-risk-launcher
 	depends = webkit2gtk-4.1
 	optdepends = libayatana-appindicator: Tray-Icon-Unterstützung
 	options = !strip
-	source = NoRiskClient-Linux-0.6.33-beta.10.deb::https://github.com/NoRiskClient/noriskclient-launcher/releases/download/v0.6.33-beta.10/NoRiskClient-Linux.deb
-	sha256sums = b8b9fa72efc9c91232b4d216e9c7224910053c984b10e81213ae5bb94d16a90c
+	source = NoRiskClient-Linux-0.6.33.deb::https://github.com/NoRiskClient/noriskclient-launcher/releases/download/v0.6.33/NoRiskClient-Linux.deb
+	sha256sums = 6ce1962cdca9f003a80c4a6d08cfea0c8ea1017ff60591b7ae89c7b4f8e9ad65
 
 pkgname = no-risk-launcher
